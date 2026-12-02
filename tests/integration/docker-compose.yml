@@ -6,7 +6,7 @@ services:
     command: redis-server --save "" --appendonly no
 
   psst:
-    image: ghcr.io/ch0wm3in/psst-secret:${PSST_IMAGE_TAG:-1.5.2}
+    image: ghcr.io/ch0wm3in/psst-secret:${PSST_IMAGE_TAG:-1.5.8}
     depends_on:
       - redis
     environment:
