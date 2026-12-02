@@ -76,4 +76,5 @@
 
 - `.github/workflows/ci.yml` runs the unit and vector tests, plus integration tests against the published `ghcr.io/ch0wm3in/psst-secret` image. It is also reusable through `workflow_call`.
 - `.github/workflows/cd.yml` runs on published releases: CI, then build, then publish to PyPI with trusted publishing (`id-token: write` only on the publish job, `pypi` environment).
+- `.github/workflows/sync-psst-secret.yml` checks for new psst-secret releases every 6 hours, on manual dispatch, or on a `psst-secret-release` `repository_dispatch`. It opens a `psst-secret-sync/<tag>` PR updating `SPEC_VERSION`, the image tag, the README and the vectors. It keeps checkout credentials because it pushes, and uses the `PSST_SYNC_TOKEN` secret when set so CI runs on the PR.
 - Pin every action to a full commit SHA with a `# vX.Y.Z` comment. Use `persist-credentials: false` on checkout, and pass untrusted values such as tag names through `env:`, never directly in `run:`.
