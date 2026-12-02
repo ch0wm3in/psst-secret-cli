@@ -2,7 +2,7 @@
 
 Command-line client for [psst-secret](https://github.com/ch0wm3in/psst-secret). Encryption happens locally; the link fragment, keys, and passwords are never sent to the server.
 
-Implements format version 1 as specified in psst-secret `v1.5.2` (`docs/format.md`).
+Implements format version 1 as specified in psst-secret `v1.5.8` (`docs/format.md`).
 
 ## Usage
 
@@ -48,4 +48,4 @@ docker compose -f tests/integration/docker-compose.yml up -d
 PSST_TEST_SERVER=http://127.0.0.1:18000 uv run pytest -m integration
 ```
 
-The test vectors in `tests/vectors/v1/` are copied from `spec/vectors/v1/` at psst-secret `v1.5.2`.
+The test vectors in `tests/vectors/v1/` are copied from `spec/vectors/v1/` at psst-secret `v1.5.8`.
