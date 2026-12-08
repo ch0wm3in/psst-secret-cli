@@ -8,7 +8,7 @@ except PackageNotFoundError:
     __version__ = "unknown"
 
 # psst-secret release whose docs/format.md and spec/vectors/ this client implements.
-SPEC_VERSION = "v1.5.9"
+SPEC_VERSION = "v1.6.0"
 API_VERSION = 1
 FORMAT_VERSION = 1
 # Versions this client can read; it only writes FORMAT_VERSION.
