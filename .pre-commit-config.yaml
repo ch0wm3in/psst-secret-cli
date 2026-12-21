@@ -27,13 +27,13 @@ repos:
 
   # Black - Python Code Formatter
   - repo: https://github.com/psf/black-pre-commit-mirror
-    rev: 26.10.1
+    rev: 26.12.0
     hooks:
       - id: black
 
   # isort - Auto sorting of imports for consistency
   - repo: https://github.com/pycqa/isort
-    rev: 10.0.0b3
+    rev: 10.0.0b4
     hooks:
       - id: isort
         args: ["--profile", "black"]
